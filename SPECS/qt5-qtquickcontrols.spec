@@ -4,8 +4,8 @@
 
 Name:    qt5-%{qt_module}
 Summary: Qt5 - module with set of QtQuick controls
-Version: 5.12.5
-Release: 1%{?dist}
+Version: 5.15.2
+Release: 2%{?dist}
 
 License: LGPLv2 or LGPLv3 and GFDL
 Url:     http://www.qt.io
@@ -88,6 +88,14 @@ done
 %endif
 
 %changelog
+* Wed Apr 28 2021 Jan Grulich <jgrulich@redhat.com> - 5.15.2-2
+- Rebuild (binutils)
+  Resolves: bz#1930049
+
+* Sun Apr 04 2021 Jan Grulich <jgrulich@redhat.com> - 5.15.2-1
+- 5.15.2
+  Resolves: bz#1930049
+
 * Mon Nov 18 2019 Jan Grulich <jgrulich@redhat.com> - 5.12.5-1
 - 5.12.5
   Resolves: bz#1733145
